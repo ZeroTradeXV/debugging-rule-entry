@@ -1,0 +1,1 @@
+When a job reports success but nothing changed, distrust the green check first: log the rows it actually touched — silent no-ops wear success as camouflage.
